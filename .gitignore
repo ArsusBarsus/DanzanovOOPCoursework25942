@@ -1,0 +1,17 @@
+# Build & Visual Studio artifacts
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.suo
+*.ilk
+*.pdb
+*.obj
+*.exe
+*.tlog
+*.lastbuildstate
+*.idb
+*.ipdb
+*.iobj
